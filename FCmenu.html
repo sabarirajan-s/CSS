@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Canteen Menu & Order</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f3f4f6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .top-nav {
+            position: sticky;
+            top: 0;
+            background-color: #d97706;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .top-nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        h1 {
+            color: #b45309;
+            text-align: center;
+        }
+
+        h2 {
+            color: #d97706;
+        }
+
+        .status-alert {
+            display: block;
+            background-color: #dcfce7;
+            color: #15803d;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .menu-grid {
+            display: flex;
+            justify-content: space-around;
+            padding: 40px;
+            margin: 30PX;
+        }
+
+        .food-card {
+            position: relative;
+            background-color: white;
+            width: 28%;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .offer-tag {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: #e11d48;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+
+        .category-item {
+            display: inline-block;
+            background-color: #fef3c7;
+            color: #b45309;
+            padding: 8px 12px;
+            margin: 5px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        .order-box {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .btn-order {
+            background-color: #16a34a;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .btn-clear {
+            background-color: #dc2626;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-nav">
+        <P style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;font-size: xx-large;color: #f3f4f6;">WELCOME ALL </P>
+    </div>
+
+    <h1>Campus Food Court</h1>
+
+    <div id="status" class="status-alert">
+        Canteen Status: OPEN (Order online for fast pickup)
+    </div>
+
+    <div id="categories" style="text-align: center; padding: 15px;">
+        <h2>Food Categories</h2>
+        <div class="category-item">Breakfast</div>
+        <div class="category-item">Lunch Meals</div>
+        <div class="category-item">Snacks</div>
+        <div class="category-item">Beverages</div>
+    </div>
+
+    <div id="specials">
+        <h2 align="center">Today's Specials</h2>
+        <div class="menu-grid">
+            <div class="food-card">
+                
+                <h3>Veg Sandwich</h3>
+                <p>Grilled with fresh vegetables and cheese.</p>
+                <b>Price: $4.00</b>
+            </div>
+            <div class="food-card">
+                
+                <h3>Chicken Wrap</h3>
+                <p>Crispy chicken with garlic sauce and salad.</p>
+                <b>Price: $6.00</b>
+            </div>
+            <div class="food-card">
+                <h3>Fruit Smoothie</h3>
+                <p>Fresh mango and banana blend.</p>
+                <b>Price: $3.50</b>
+            </div>
+        </div>
+    </div>
+
+    <div id="order" class="order-box">
+        <h2>Pre-Order Your Meal</h2>
+        <form action="#" method="post">
+
+            <label>Student Name:</label><br>
+            <input type="text" name="student_name"><br><br>
+
+            <label>Roll Number:</label><br>
+            <input type="text" name="roll_no"><br><br>
+
+            <label>Select Item:</label><br>
+            <select name="food_item">
+                <option value="sandwich">Veg Sandwich ($4.00)</option>
+                <option value="wrap">Chicken Wrap ($6.00)</option>
+                <option value="smoothie">Fruit Smoothie ($3.50)</option>
+            </select><br><br>
+
+            <label>Pickup Time:</label><br>
+            <input type="radio" name="pickup_time" value="break"> 10:30 AM Break
+            <input type="radio" name="pickup_time" value="lunch"> 1:00 PM Lunch
+            <br><br>
+
+            <input type="checkbox" name="confirm"> Confirm order details
+            <br><br>
+
+            <input type="submit" value="Submit Order" class="btn-order">
+            <input type="reset" value="Reset Order" class="btn-clear">
+
+        </form>
+    </div>
+
+   
+</body>
+</html>
